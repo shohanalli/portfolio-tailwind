@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>UI/UX Designer Portfolio</title>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+  <!-- Tailwind Config -->
+<script src="js/tailwind-config.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet">
+<!-- Material Symbols for service icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0" rel="stylesheet">
+<style>
+  .material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 300,'GRAD' 0,'opsz' 48}
+  .text-gradient{background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+</style>
+</head>
+<body class="bg-dark-bg bg-dark-gradient text-white font-body overflow-x-hidden min-h-screen relative antialiased selection:bg-primary selection:text-white">
+<div class="absolute inset-0 bg-subtle-glow pointer-events-none z-0 opacity-40"></div>
+<div class="gradient-blob blob-1"></div>
+<div class="gradient-blob blob-2"></div>
+<nav class="sticky top-0 z-50 container mx-auto px-6 py-4 flex items-center justify-between backdrop-blur-sm bg-card-dark/80 shadow-md">
+<div class="flex items-center space-x-2">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary p-0.5 bg-card-dark flex items-center justify-center">
+<img alt="Elito Logo" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk_2xiF05CL0USeZDy6AVTbFAQlYt2oMmk2NTPntuTIuOSsrBpFkthpYiz6eVxTzWMwBwO6cE--fBV5XGm4zYC829u3QjM7hQ25tbfJy0f6OMxuTiNCUM1_il7nwLnJk4WgCgrixf1e0a0tonxehS0OCR0yfP0YAzu5vwqayGkH367lOkeK7Hi-vRHN_BtpOyOVaeopXrQBHasAOMgpkOc7rsWGrg9YG_dKWZp_eVqw6ll3MW4fIGpxB-vnsQT4z4aa431mz3mLJ0"/>
+</div>
+<span class="text-2xl font-bold tracking-wide text-white">Elito<span class="text-primary">.</span></span>
+</div>
+<div class="hidden md:flex items-center space-x-8 font-medium text-sm">
+  <div class="flex flex-col items-center group cursor-pointer">
+    <a class="text-white hover:text-primary transition-colors" href="#">Home</a>
+    <span class="w-6 h-1 bg-primary rounded mt-1 shadow-glow"></span>
+  </div>
+  <div class="flex flex-col items-center group cursor-pointer">
+    <a id="nav-about" class="text-gray-400 hover:text-primary transition-colors" href="#about">About</a>
+    <span id="nav-about-underline" class="w-0 h-1 bg-primary rounded mt-1 shadow-glow transition-all duration-200"></span>
+  </div>
+  <a class="text-gray-400 hover:text-primary transition-colors" href="#services">Service</a>
+  <a class="text-gray-400 hover:text-primary transition-colors" href="#">Portfolio</a>
+  <a class="text-gray-400 hover:text-primary transition-colors" href="#">Contact</a>
+  <a class="text-gray-400 hover:text-primary transition-colors" href="#">Blog</a>
+</div>
+<a class="hidden md:flex items-center space-x-2 bg-primary hover:bg-green-500 text-white font-semibold px-6 py-2.5 rounded-full shadow-glow transition-all transform hover:scale-105" href="#">
+<span>Resume</span>
+<i class="fas fa-arrow-down text-xs"></i>
+</a>
+<button id="nav-toggle" class="md:hidden text-2xl text-white">
+<i class="fas fa-bars"></i>
+</button>
+
+<!-- Mobile menu (hidden by default) -->
+<div id="mobile-menu" class="md:hidden hidden absolute top-full left-0 w-full bg-card-dark/95 backdrop-blur-sm py-6 z-40">
+  <div class="container mx-auto px-6">
+    <div class="flex flex-col items-center space-y-4 font-medium text-base">
+      <a class="text-white hover:text-primary transition-colors" href="#">Home</a>
+      <a class="text-gray-300 hover:text-primary transition-colors" href="#about">About</a>
+      <a class="text-gray-300 hover:text-primary transition-colors" href="#">Service</a>
+      <a class="text-gray-300 hover:text-primary transition-colors" href="#">Portfolio</a>
+      <a class="text-gray-300 hover:text-primary transition-colors" href="#">Contact</a>
+      <a class="text-gray-300 hover:text-primary transition-colors" href="#">Blog</a>
+      <a class="mt-2 inline-flex items-center bg-primary text-black font-semibold px-6 py-2 rounded-full" href="#">Resume</a>
+    </div>
+  </div>
+</div>
+
+</nav>
+<main class="relative z-10 container mx-auto px-6 flex flex-col-reverse lg:flex-row items-center justify-between mt-10 lg:mt-20 lg:pb-20">
+<div class="w-full lg:w-1/2 space-y-6 text-center lg:text-left pt-12 lg:pt-0">
+<h2 class="text-secondary text-3xl font-bold">Hello,</h2>
+<h1 class="text-5xl lg:text-7xl font-bold text-white leading-tight">
+                I Am Ronald.
+            </h1>
+<h3 class="text-2xl lg:text-3xl font-semibold text-primary">UI/UX Designer</h3>
+<p class="text-gray-400 max-w-lg mx-auto lg:mx-0 leading-relaxed text-base lg:text-lg">
+                Must explain to how all this mistaken idea denouncing pleasure pain the system and expound the actual teachings of the great explorer of the truth.
+            </p>
+<div class="pt-4">
+<a class="inline-flex items-center space-x-3 bg-primary hover:bg-green-500 text-white font-bold px-8 py-3.5 rounded-full shadow-lg shadow-green-500/30 transition-all transform hover:-translate-y-1" href="#">
+<span>Hire Me</span>
+<i class="fas fa-arrow-right"></i>
+</a>
+</div>
+</div>
+<div class="w-full lg:w-1/2 relative flex justify-center lg:justify-end mt-10 lg:mt-0">
+<div class="relative w-[350px] h-[350px] sm:w-[450px] sm:h-[450px] lg:w-[500px] lg:h-[500px] bg-card-dark border border-white/5 rounded-full flex items-end justify-center overflow-visible shadow-2xl">
+<div class="absolute bottom-0 w-[90%] h-[95%] overflow-hidden rounded-b-full">
+<img alt="Ronald UI/UX Designer" class="w-full h-full object-cover object-top transform scale-110 translate-y-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtTsYOskll9fQ6LcN_oHWK4vZBFCsgUuIT5YsP2YeEswK75rYVOXNso_sHVHMfxkzgKSuu8Xfqfky7IdXozekkqEIf_g8_4bo9D2cY7Bbj6qsvoylcuwV46wZp_mM-eil0-bSat7DG8lTf0CwMDP5yPwWHiD6JRTBjkpYxRtCZgn3SNTcnyilIJ3NvoCCdcF4H28s3obfEPcXH6kFe_c1aYRBi8tkdh0L0DoCMQc0VmuYeQXE9q04v532iYIGGor3INQrXHNEG-Ak"/>
+</div>
+<div class="absolute top-10 -left-4 sm:top-16 sm:-left-10 w-16 h-16 sm:w-20 sm:h-20 bg-card-dark border border-white/10 rounded-2xl shadow-floating flex items-center justify-center animate-float z-20">
+<div class="w-10 h-10 sm:w-12 sm:h-12 bg-[#001e36] rounded-lg flex items-center justify-center text-[#31a8ff] font-bold text-xl sm:text-2xl border border-[#31a8ff]/50">
+                        Ps
+                    </div>
+</div>
+<div class="absolute top-20 -right-4 sm:top-24 sm:-right-8 w-16 h-16 sm:w-20 sm:h-20 bg-card-dark border border-white/10 rounded-2xl shadow-floating flex items-center justify-center animate-float-delayed z-20">
+<div class="w-10 h-10 sm:w-12 sm:h-12 bg-[#330000] rounded-lg flex items-center justify-center text-[#ff9a00] font-bold text-xl sm:text-2xl border border-[#ff9a00]/50">
+                        Ai
+                    </div>
+</div>
+<div class="absolute bottom-10 -right-2 sm:bottom-16 sm:-right-6 w-16 h-16 sm:w-20 sm:h-20 bg-card-dark border border-white/10 rounded-2xl shadow-floating flex items-center justify-center animate-float z-20">
+<img alt="Sketch" class="w-8 h-8 sm:w-10 sm:h-10 opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArsFQZZ7GgSzjmPM8X7TFFfv9RxSPzbpmlX6b1wGnXass6OqqZzUIJz3pduRKDtW4Y1uG6fpbjSBLanaM1J7Oyj3NN0EJhf4e2WZ74dDaLujrV8toyQgZ-46-IcQlBP3iHvmluqHgBERgalJInIPsdxpop_6nXydlosW6WeQfLq36LMvmAEAFXEDLgbLwt4IPwOMBhqiyipANt2OZi9HH8xueYmJ5LzZlTvwq1Iy75LGCMpF3lJO2RtQPTmX4Zeb9LzGZqH4HlgRA"/>
+</div>
+<div class="absolute bottom-6 -left-10 sm:bottom-12 sm:-left-20 bg-card-dark border border-white/10 py-3 px-5 sm:py-4 sm:px-6 rounded-2xl shadow-floating flex items-center space-x-4 animate-float-delayed z-20">
+<div class="w-10 h-10 sm:w-12 sm:h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary relative">
+<i class="fas fa-shield-alt text-lg sm:text-xl"></i>
+<i class="fas fa-check text-[10px] absolute mt-0.5 text-white font-bold"></i>
+</div>
+<div class="text-left">
+<h4 class="font-bold text-lg sm:text-xl text-white">1500+</h4>
+<p class="text-xs sm:text-sm text-gray-400">Complete Project</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<div class="absolute top-0 right-0 w-1/2 h-full pointer-events-none overflow-hidden z-0 opacity-[0.03]">
+<div class="absolute top-[-10%] right-[-10%] w-[800px] h-[800px] border border-white rounded-full"></div>
+<div class="absolute top-[5%] right-[5%] w-[600px] h-[600px] border border-white rounded-full"></div>
+<div class="absolute top-[20%] right-[20%] w-[400px] h-[400px] border border-white rounded-full"></div>
+</div>
+
+<section id="about" class="relative w-full py-16 lg:py-24 overflow-hidden bg-card-dark text-white">
+<div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-0">
+<div class="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-primary/5 rounded-full blur-[100px]"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[600px] h-[600px] bg-purple-600/5 rounded-full blur-[120px]"></div>
+<svg class="absolute top-1/2 left-0 -translate-y-1/2 -translate-x-1/3 w-[800px] h-[800px] text-gray-200 opacity-40" fill="none" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+<path d="M400 800C179.086 800 0 620.914 0 400C0 179.086 179.086 0 400 0" stroke="currentColor" stroke-width="1.5"></path>
+<circle cx="400" cy="400" r="300" stroke="currentColor" stroke-dasharray="10 10" stroke-width="1.5"></circle>
+<path d="M400 600C289.543 600 200 510.457 200 400C200 289.543 289.543 200 400 200" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+</div>
+<div class="container mx-auto px-6 relative z-10">
+<div class="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-16 lg:gap-24">
+<div class="w-full lg:w-5/12 flex flex-col items-center lg:items-end justify-center pt-8">
+<div class="relative">
+<div class="relative z-10 bg-card-dark rounded-2xl w-72 h-80 flex flex-col items-center justify-center border border-white/10">
+<h3 class="text-8xl font-bold leading-tight text-primary">08</h3>
+<p class="text-lg font-medium text-gray-400 mt-2">Years of Experience</p>
+</div>
+<div class="absolute -bottom-8 -right-8 z-20 bg-card-dark shadow-xl rounded-xl p-5 border border-white/10 flex items-center gap-4 w-64 backdrop-blur-sm bg-opacity-95">
+<div class="flex flex-col">
+<span class="text-3xl font-bold text-green-500">100%</span>
+<span class="text-xs uppercase tracking-widest text-gray-500 font-semibold mt-1">Clients Satisfactions</span>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full lg:w-6/12">
+<div class="mb-10 text-center lg:text-left">
+<h2 class="text-4xl lg:text-5xl font-bold mb-6">
+My Advantage
+</h2>
+<p class="text-gray-400 text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+Must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account the system and expound the actual and praising pain was born.
+</p>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-5">
+  <div class="bg-card-dark rounded-2xl p-6 border border-yellow-500 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-yellow-500/20 hover:-translate-y-1 transition-all duration-300">
+    <span class="text-3xl font-bold text-white mb-2">98%</span>
+    <span class="text-sm font-semibold text-yellow-500 tracking-wide">Figma</span>
+  </div>
+  <div class="bg-card-dark rounded-2xl p-6 border border-emerald-500 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-emerald-500/20 hover:-translate-y-1 transition-all duration-300">
+    <span class="text-3xl font-bold text-white mb-2">92%</span>
+    <span class="text-sm font-semibold text-emerald-500 tracking-wide">Sketch</span>
+  </div>
+  <div class="bg-card-dark rounded-2xl p-6 border border-rose-500 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-rose-500/20 hover:-translate-y-1 transition-all duration-300">
+    <span class="text-3xl font-bold text-white mb-2">88%</span>
+    <span class="text-sm font-semibold text-rose-500 tracking-wide">Photoshop</span>
+  </div>
+  <div class="bg-card-dark rounded-2xl p-6 border border-orange-500 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-orange-500/20 hover:-translate-y-1 transition-all duration-300">
+    <span class="text-3xl font-bold text-white mb-2">72%</span>
+    <span class="text-sm font-semibold text-orange-500 tracking-wide">Illustrator</span>
+  </div>
+  <div class="bg-card-dark rounded-2xl p-6 border border-sky-500 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-sky-500/20 hover:-translate-y-1 transition-all duration-300">
+    <span class="text-3xl font-bold text-white mb-2">43%</span>
+    <span class="text-sm font-semibold text-sky-500 tracking-wide">WordPress</span>
+  </div>
+  <div class="bg-card-dark rounded-2xl p-6 border border-purple-500 flex flex-col items-center justify-center text-center shadow-sm hover:shadow-purple-500/20 hover:-translate-y-1 transition-all duration-300">
+    <span class="text-3xl font-bold text-white mb-2">37%</span>
+    <span class="text-sm font-semibold text-purple-500 tracking-wide">ReactJS</span>
+  </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- service section -->
+<section id="services" class="relative w-full py-16 lg:py-24 overflow-hidden text-white">
+  <div class="container mx-auto px-6">
+    <div class="text-center mb-16 space-y-4">
+      <h2 class="text-3xl md:text-5xl font-bold tracking-tight">Popular Services</h2>
+      <p class="text-gray-400 max-w-2xl mx-auto text-sm md:text-base leading-relaxed">Must explain to you how all this mistaken idea of denouncing pleasure born and give you a complete account the system</p>
+    </div>
+
+    <div class="flex flex-wrap justify-center gap-4 mb-16">
+      <button class="group relative px-8 py-2.5 rounded-full border border-primary bg-transparent text-primary font-bold text-sm md:text-base transition-all duration-300 hover:bg-primary hover:text-black">Design</button>
+      <button class="px-8 py-2.5 rounded-full border border-transparent bg-card-dark text-gray-300 font-medium text-sm md:text-base transition-all duration-300 hover:bg-gray-700">Development</button>
+      <button class="px-8 py-2.5 rounded-full border border-transparent bg-card-dark text-gray-300 font-medium text-sm md:text-base transition-all duration-300 hover:bg-gray-700">Marketing</button>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+      <article class="group relative bg-card-dark rounded-2xl p-8 border border-white/10 hover:border-primary transition-all duration-300 hover:-translate-y-1 shadow-sm hover:shadow-xl">
+        <div class="flex flex-col items-center text-center h-full">
+          <div class="mb-6 w-16 h-16 flex items-center justify-center rounded-full bg-[#0f1720] group-hover:bg-primary/10 transition-colors duration-300">
+            <span class="material-symbols-outlined text-[32px] text-primary transition-transform duration-300 group-hover:scale-110">design_services</span>
+          </div>
+          <h3 class="text-xl font-bold mb-4 text-white">Graphic Design</h3>
+          <p class="text-sm text-gray-400 mb-8 leading-relaxed">Explain to you how all this mistaken idea of denouncing pleasure born and give you complete account the system.</p>
+          <a class="mt-auto inline-flex items-center text-xs font-bold tracking-wider uppercase text-white group-hover:text-primary transition-colors duration-300" href="#">Learn More <span class="material-symbols-outlined text-base ml-2 transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+        </div>
+      </article>
+
+      <article class="group relative bg-card-dark rounded-2xl p-8 border border-white/10 hover:border-primary transition-all duration-300 hover:-translate-y-1 shadow-sm hover:shadow-xl">
+        <div class="flex flex-col items-center text-center h-full">
+          <div class="mb-6 w-16 h-16 flex items-center justify-center rounded-full bg-[#0f1720] group-hover:bg-primary/10 transition-colors duration-300">
+            <span class="material-symbols-outlined text-[32px] text-primary transition-transform duration-300 group-hover:scale-110">palette</span>
+          </div>
+          <h3 class="text-xl font-bold mb-4 text-white">Brand Identity</h3>
+          <p class="text-sm text-gray-400 mb-8 leading-relaxed">Explain to you how all this mistaken idea of denouncing pleasure born and give you complete account the system.</p>
+          <a class="mt-auto inline-flex items-center text-xs font-bold tracking-wider uppercase text-white group-hover:text-primary transition-colors duration-300" href="#">Learn More <span class="material-symbols-outlined text-base ml-2 transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+        </div>
+      </article>
+
+      <article class="group relative bg-card-dark rounded-2xl p-8 border border-white/10 hover:border-primary transition-all duration-300 hover:-translate-y-1 shadow-sm hover:shadow-xl">
+        <div class="flex flex-col items-center text-center h-full">
+          <div class="mb-6 w-16 h-16 flex items-center justify-center rounded-full bg-[#0f1720] group-hover:bg-primary/10 transition-colors duration-300">
+            <span class="material-symbols-outlined text-[32px] text-primary transition-transform duration-300 group-hover:scale-110">dashboard</span>
+          </div>
+          <h3 class="text-xl font-bold mb-4 text-white">UI/UX Design</h3>
+          <p class="text-sm text-gray-400 mb-8 leading-relaxed">Explain to you how all this mistaken idea of denouncing pleasure born and give you complete account the system.</p>
+          <a class="mt-auto inline-flex items-center text-xs font-bold tracking-wider uppercase text-white group-hover:text-primary transition-colors duration-300" href="#">Learn More <span class="material-symbols-outlined text-base ml-2 transition-transform duration-300 group-hover:translate-x-1">arrow_forward</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+
+<script src="js/nav.js"></script>
+</body>
+</html>
+<!-- Experience section (embedded from experience.html) -->
+<section id="experience" class="relative w-full py-16 lg:py-24 overflow-hidden bg-card-dark text-white">
+  <div class="absolute inset-0 z-0 pointer-events-none overflow-hidden flex justify-center items-center">
+    <div class="w-[800px] h-[600px] bg-primary/10 rounded-full blur-[120px] opacity-40"></div>
+  </div>
+  <div class="container mx-auto px-6 relative z-10">
+    <div class="text-center mb-16">
+      <h2 class="text-3xl md:text-5xl font-bold mb-4 tracking-tight">My Work Experience</h2>
+      <p class="text-sm md:text-base text-gray-400 max-w-2xl mx-auto leading-relaxed">Must explain to you how all this mistaken idea of denouncing pleasure born and give you a complete account the system</p>
+    </div>
+
+    <div class="space-y-6">
+      <div class="group bg-card-dark rounded-xl p-6 md:p-8 flex flex-col md:flex-row items-center gap-6 md:gap-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-transparent">
+        <div class="w-full md:w-32 text-center md:text-left">
+          <span class="text-lg font-bold text-gray-300">2015 - 2016</span>
+        </div>
+        <div class="shrink-0">
+          <div class="w-14 h-14 rounded-full bg-[#0f1720] flex items-center justify-center overflow-hidden border border-white/10">
+            <svg class="w-8 h-8 text-purple-500" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2C9.5 5 5 8 5 12C5 15.866 8.13401 19 12 19C15.866 19 19 15.866 19 12C19 8 14.5 5 12 2Z" fill="url(#grad1)"></path>
+              <path d="M12 22C10 20 8 18 12 14C16 18 14 20 12 22Z" fill="#A855F7"></path>
+              <defs>
+                <linearGradient gradientUnits="userSpaceOnUse" id="grad1" x1="12" x2="12" y1="2" y2="19">
+                  <stop stop-color="#E879F9"></stop>
+                  <stop offset="1" stop-color="#C084FC"></stop>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+        <div class="flex-1 text-center md:text-left">
+          <h3 class="text-xl font-bold text-white mb-1">Junior Visual Designer</h3>
+          <p class="text-sm font-medium"><span class="text-primary">Trapeza Group, USA.</span></p>
+        </div>
+        <div class="w-full md:w-auto flex justify-center md:justify-end">
+          <a class="inline-flex items-center gap-2 text-sm font-semibold text-gray-400 hover:text-primary transition-colors" href="#">Go to website <span class="material-symbols-outlined text-base">arrow_forward</span></a>
+        </div>
+      </div>
+
+      <div class="group bg-card-dark rounded-xl p-6 md:p-8 flex flex-col md:flex-row items-center gap-6 md:gap-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-transparent">
+        <div class="w-full md:w-32 text-center md:text-left">
+          <span class="text-lg font-bold text-gray-300">2017 - 2018</span>
+        </div>
+        <div class="shrink-0">
+          <div class="w-14 h-14 rounded-full bg-[#0f1720] flex items-center justify-center overflow-hidden border border-white/10">
+            <svg class="w-8 h-8 text-blue-500" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M5 4h14a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1zm2 3v9h2v-4h3v-2H9V9h4V7H7z" fill="#3B82F6"></path>
+            </svg>
+          </div>
+        </div>
+        <div class="flex-1 text-center md:text-left">
+          <h3 class="text-xl font-bold text-white mb-1">UI/UX Designer</h3>
+          <p class="text-sm font-medium"><span class="text-primary">Gallerie Ontario, Canada</span><span class="text-gray-400 font-normal ml-1">(Remote)</span></p>
+        </div>
+        <div class="w-full md:w-auto flex justify-center md:justify-end">
+          <a class="inline-flex items-center gap-2 text-sm font-semibold text-gray-400 hover:text-primary transition-colors" href="#">Go to website <span class="material-symbols-outlined text-base">arrow_forward</span></a>
+        </div>
+      </div>
+
+      <div class="group bg-card-dark rounded-xl p-6 md:p-8 flex flex-col md:flex-row items-center gap-6 md:gap-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-transparent">
+        <div class="w-full md:w-32 text-center md:text-left">
+          <span class="text-lg font-bold text-gray-300">2019 - 2020</span>
+        </div>
+        <div class="shrink-0">
+          <div class="w-14 h-14 rounded-full bg-[#0f1720] flex items-center justify-center overflow-hidden border border-white/10">
+            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" fill="#F3F4F6" fill-opacity="0.06"></path>
+              <path d="M12 12L17 7" stroke="#10B981" stroke-linecap="round" stroke-width="3"></path>
+              <path d="M12 12L7 7" stroke="#3B82F6" stroke-linecap="round" stroke-width="3"></path>
+              <path d="M12 12V18" stroke="#F59E0B" stroke-linecap="round" stroke-width="3"></path>
+            </svg>
+          </div>
+        </div>
+        <div class="flex-1 text-center md:text-left">
+          <h3 class="text-xl font-bold text-white mb-1">Senior UI/UX Designer</h3>
+          <p class="text-sm font-medium"><span class="text-primary">Morson Hybrid, Canada</span></p>
+        </div>
+        <div class="w-full md:w-auto flex justify-center md:justify-end">
+          <a class="inline-flex items-center gap-2 text-sm font-semibold text-gray-400 hover:text-primary transition-colors" href="#">Go to website <span class="material-symbols-outlined text-base">arrow_forward</span></a>
+        </div>
+      </div>
+
+      <div class="group bg-card-dark rounded-xl p-6 md:p-8 flex flex-col md:flex-row items-center gap-6 md:gap-8 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border border-transparent">
+        <div class="w-full md:w-32 text-center md:text-left">
+          <span class="text-lg font-bold text-gray-300">2019 - Present</span>
+        </div>
+        <div class="shrink-0">
+          <div class="w-14 h-14 rounded-full bg-[#0f1720] flex items-center justify-center overflow-hidden border border-white/10">
+            <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#F472B6"></path>
+              <path d="M9 12l2 2 4-4" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+            </svg>
+          </div>
+        </div>
+        <div class="flex-1 text-center md:text-left">
+          <h3 class="text-xl font-bold text-white mb-1">Product Designer</h3>
+          <p class="text-sm font-medium"><span class="text-primary">Myant Inc. Etobicoke, ON</span><span class="text-gray-400 font-normal ml-1">(Remote)</span></p>
+        </div>
+        <div class="w-full md:w-auto flex justify-center md:justify-end">
+          <a class="inline-flex items-center gap-2 text-sm font-semibold text-gray-400 hover:text-primary transition-colors" href="#">Go to website <span class="material-symbols-outlined text-base">arrow_forward</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
