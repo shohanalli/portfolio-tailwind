@@ -4,13 +4,14 @@
             filter: blur(120px);
             z-index: 0;
             pointer-events: none;
-        }.blob-1 { top: -20%; left: -10%; width: 700px; height: 700px; background: #253329; opacity: 0.6; }
+        }
+        /* .blob-1 { top: -20%; left: -10%; width: 700px; height: 700px; background: #253329; opacity: 0.6; }
         .blob-2 { bottom: -10%; right: -10%; width: 600px; height: 600px; background: #1a202c; opacity: 0.5; }
         @keyframes float {
             0% { transform: translateY(0px); }
             50% { transform: translateY(-10px); }
             100% { transform: translateY(0px); }
-        }
+        } */
         .animate-float {
             animation: float 4s ease-in-out infinite;
         }
@@ -25,3 +26,15 @@
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
+        /* Fix: prevent unexpected extra space below the page
+           - ensure the root is full-height and hide horizontal overflow
+           - keep vertical scrolling enabled */
+
+        html, body {
+    min-height: 100%;
+    height: auto;
+}
+body {
+    overflow-x: hidden;
+    overflow-y: auto;
+}

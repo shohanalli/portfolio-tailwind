@@ -4,6 +4,9 @@
                     colors: {
                         primary: "#5BCF7A", 
                         secondary: "#FFD233", 
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#111111",
+                        "surface-dark": "#1A1A1A",
                         "dark-bg": "#121212", 
                         "card-dark": "#1E1E1E", 
                         "border-dark": "#2C2C2C",
